@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sriram K | Technical Support Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of Sriram K, an electronics and communication engineering graduate working as a technical support engineer. It shows his experience monitoring a solar plant on SCADA, his networking and security projects, skills, education and contact links. Also known as a résumé site or developer-style portfolio for a support engineer.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Sriram K: technical support engineer with hands-on incident monitoring, troubleshooting and networking experience.">
+<style>
+:root{
+  --bg:#F2F5F8; --surface:#FFFFFF; --ink:#14212B; --muted:#4A5B69; --line:#D3DCE4;
+  --accent:#0B5FA5; --accent-ink:#FFFFFF; --signal:#B45F06; --ok:#1B7F4B;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1B26; --surface:#16273A; --ink:#E7EEF4; --muted:#A3B4C2; --line:#2A3E52;
+    --accent:#7DBCF2; --accent-ink:#0F1B26; --signal:#F0B25C; --ok:#5FD39A; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F1B26; --surface:#16273A; --ink:#E7EEF4; --muted:#A3B4C2; --line:#2A3E52;
+  --accent:#7DBCF2; --accent-ink:#0F1B26; --signal:#F0B25C; --ok:#5FD39A; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style",Georgia,"Times New Roman",serif;line-height:1.15;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--signal);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px;flex-wrap:wrap}
+.top nav{display:flex;gap:18px;flex-wrap:wrap}
+.top a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.top a:hover{color:var(--accent)}
+button.theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-size:.9rem;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding:40px 0 56px}
+.hero h1{font-size:clamp(2.4rem,6vw,3.9rem);letter-spacing:-.02em}
+.role{font-size:1.2rem;color:var(--accent);margin:10px 0 18px;font-weight:600}
+.hero p{color:var(--muted);max-width:52ch;margin:0 0 22px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:600;border:1px solid var(--accent)}
+.btn.p{background:var(--accent);color:var(--accent-ink)}
+.btn.s{color:var(--accent)}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;color:var(--muted);margin-bottom:16px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ok)}
+.log{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.log h2{font-size:1.15rem;margin-bottom:4px}
+.log .sub{color:var(--muted);font-size:.88rem;margin:0 0 14px}
+.log ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.log li{position:relative;padding:0 0 12px 18px;font-size:.93rem}
+.log li:last-child{padding-bottom:0}
+.log li::before{content:"";position:absolute;left:-6px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.log li.alarm::before{background:var(--signal);border-color:var(--signal)}
+.log b{display:block}
+.log span{color:var(--muted)}
+section{padding:48px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:1.9rem;margin-bottom:22px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.fact{border-left:3px solid var(--accent);padding:2px 0 2px 14px}
+.fact b{display:block;font-size:1.05rem}
+.fact span{color:var(--muted);font-size:.92rem}
+.job{margin-bottom:30px}
+.job:last-child{margin-bottom:0}
+.job header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.job h3{font-size:1.25rem}
+.when{color:var(--muted);font-size:.92rem}
+.org{color:var(--accent);margin:2px 0 10px;font-weight:600}
+ul{margin:0;padding-left:1.2em}
+li{margin-bottom:6px;max-width:75ch}
+.proj{display:grid;grid-template-columns:1fr 2fr;gap:8px 28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.proj:first-of-type{padding-top:0}
+.proj:last-child{border-bottom:0;padding-bottom:0}
+.proj h3{font-size:1.2rem}
+.proj .when{display:block;margin-top:4px}
+.proj p{margin:0 0 8px;max-width:70ch}
+.tools{color:var(--muted);font-size:.92rem}
+.skills{display:grid;grid-template-columns:200px 1fr;gap:12px 24px}
+.skills dt{font-weight:700}
+.skills dd{margin:0;color:var(--muted)}
+.edu{display:grid;gap:14px}
+.edu div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.edu span{color:var(--muted)}
+.contact p{max-width:55ch;color:var(--muted);margin:0 0 20px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+@media (max-width:780px){
+  .hero{grid-template-columns:1fr;gap:28px;padding-top:20px}
+  .facts{grid-template-columns:1fr}
+  .proj{grid-template-columns:1fr}
+  .skills{grid-template-columns:1fr;gap:2px}
+  .skills dd{margin-bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.top nav,button.theme{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <strong>Sriram K</strong>
+    <nav aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" id="theme" type="button">Switch theme</button>
+  </div>
+
+  <main>
+  <div class="hero">
+    <div>
+      <div class="status"><span class="dot"></span>Open to Technical Support Engineer roles</div>
+      <h1>Sriram K</h1>
+      <div class="role">Technical Support Engineer</div>
+      <p>I monitor live systems, find out what tripped and why, and hand issues over with the details the next person needs. I’m an electronics and communication engineer, building on networking, Windows and Linux, and security to support enterprise workspace and endpoint products.</p>
+      <div class="btns">
+        <a class="btn p" href="mailto:sriramkoffl@gmail.com">Email me</a>
+        <a class="btn s" href="https://www.linkedin.com/in/sriram-k-464476255">LinkedIn</a>
+      </div>
+    </div>
+    <aside class="log" aria-label="How I handle an alarm">
+      <h2>How I work a trip alarm</h2>
+      <p class="sub">From my shifts on a 55 MW solar plant</p>
+      <ol>
+        <li class="alarm"><b>Detect</b><span>Alarm appears on SCADA, such as an inverter trip or total plant trip.</span></li>
+        <li><b>Acknowledge</b><span>Confirm it so the team knows someone is on it.</span></li>
+        <li><b>Triage</b><span>Check the likely cause and the communication links to field devices.</span></li>
+        <li><b>Restore</b><span>Support troubleshooting until generation is back.</span></li>
+        <li><b>Document</b><span>Record the fault and the events around it.</span></li>
+        <li><b>Escalate</b><span>Pass unresolved issues to the O&amp;M Manager with clear details.</span></li>
+      </ol>
+    </aside>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p style="max-width:70ch;margin:0">I work shifts where alarms are real and downtime costs money, so I’ve learned to stay calm, check the facts first and communicate clearly. I want to bring that habit to customer support: understand the problem, reproduce it, fix it or escalate it well, and write it down so the next person doesn’t start from zero.</p>
+      <div class="facts">
+        <div class="fact"><b>55 MW plant</b><span>monitored live on SCADA in shift-based operation</span></div>
+        <div class="fact"><b>Packet-level analysis</b><span>used in my network security project</span></div>
+        <div class="fact"><b>3 projects</b><span>across IoT, AI and network security</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="job">
+        <header><h3>Technical Support Engineer</h3><span class="when">Aug 2026 – Present</span></header>
+        <div class="org">Aarudhra Wind Energy Pvt. Ltd., 55 MW Solar Power Plant</div>
+        <ul>
+          <li>Monitor plant and inverter performance in real time on SCADA (Emerson/Adaptive) in a shift-based operation.</li>
+          <li>Detect and acknowledge critical alarms, including total plant trip and inverter trip events, and perform first-level triage to identify the probable cause.</li>
+          <li>Troubleshoot faults and support restoration of generation, minimizing downtime.</li>
+          <li>Verify communication links between field devices and the monitoring system using an adaptive communication tool.</li>
+          <li>Document faults and events using MS Office, and escalate unresolved issues to the O&amp;M Manager with clear details.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <header><h3>IoT Intern</h3><span class="when">Jun 2024 – Jul 2024</span></header>
+        <div class="org">Emglitz Technologies</div>
+        <ul>
+          <li>Worked on IoT-based automation systems and collaborated with the team to understand requirements and implementation workflows.</li>
+          <li>Gained exposure to electronics, automation concepts and project coordination.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <article class="proj">
+        <div><h3>ML-Enabled Security Framework for Simulated Underwater Acoustic Networks</h3><span class="when">Jul 2025 – Mar 2026</span></div>
+        <div>
+          <p>A forensic analysis system with AI-driven anomaly detection to identify cyber threats in a simulated network.</p>
+          <p>I implemented machine learning models for real-time traffic classification and automated forensic reporting, and analyzed network traffic and packet traces to investigate abnormal behavior.</p>
+          <div class="tools">Tools: Cisco Packet Tracer, machine learning</div>
+        </div>
+      </article>
+      <article class="proj">
+        <div><h3>Smart Traffic Management System Using IoT and AI</h3><span class="when">Oct 2024 – Jan 2025</span></div>
+        <div>
+          <p>A system that analyzes vehicle flow and optimizes traffic signal timing using real-time data collection and predictive analysis.</p>
+          <div class="tools">Tools: Arduino, serial communication</div>
+        </div>
+      </article>
+      <article class="proj">
+        <div><h3>IoT Street Light and Automation System</h3><span class="when">May 2024</span></div>
+        <div>
+          <p>A sensor-based street-light automation system built with Arduino, a relay module and the Blynk platform. I handled hardware testing, debugging and integration with the team.</p>
+          <div class="tools">Tools: Arduino, relay module, sensors, Blynk</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Networking</dt><dd>TCP/IP, DNS, HTTP/HTTPS, FTP, DHCP, Wi-Fi, VLAN, subnetting and routing (foundational)</dd>
+        <dt>Operating systems</dt><dd>Windows, Linux, Android, iOS</dd>
+        <dt>Support and monitoring</dt><dd>Incident triage, root cause identification, escalation, alarm monitoring, incident documentation</dd>
+        <dt>Tools</dt><dd>Cisco Packet Tracer, VMware, Excel and Google Sheets</dd>
+        <dt>Learning now</dt><dd>Virtualization, cloud, Active Directory, SSO, MFA, MDM</dd>
+        <dt>AI tools</dt><dd>Claude (with plugins) for troubleshooting and learning, and Notion to track daily activities</dd>
+        <dt>Working style</dt><dd>Communication, problem-solving, analytical thinking, teamwork, time management</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2>Education and certifications</h2>
+      <div class="edu">
+        <div><strong>B.E. Electronics &amp; Communication Engineering, Sri Krishna College of Engineering and Technology</strong><span>2022 – 2026 · CGPA 6.76 / 10</span></div>
+        <div><strong>Applied AI and ML certification</strong><span>In progress</span></div>
+        <div><strong>12th (CISCE), Jeevana International School, Madurai South</strong><span>2022 · 57.75%</span></div>
+        <div><strong>10th (CISCE), Jeevana International School, Madurai South</strong><span>2020 · 65.80%</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>I’m looking for a technical support role where I can learn the product deeply and help customers solve real problems. Email is the quickest way to reach me.</p>
+      <div class="links">
+        <a class="btn p" href="mailto:sriramkoffl@gmail.com">sriramkoffl@gmail.com</a>
+        <a class="btn s" href="tel:+919944322552">+91 99443 22552</a>
+        <a class="btn s" href="https://www.linkedin.com/in/sriram-k-464476255">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer>Sriram K · Madurai, Tamil Nadu, India</footer>
+</div>
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById("theme");
+  btn.addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")==="dark"||(root.getAttribute("data-theme")!=="light"&&window.matchMedia("(prefers-color-scheme: dark)").matches);
+    root.setAttribute("data-theme",dark?"light":"dark");
+  });
+})();
+</script>
+</body>
+</html>
